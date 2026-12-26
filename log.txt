@@ -1,0 +1,2 @@
+ecmwf 2026122612: 61 steps in 384s
+gfs 2026122618: 61 steps in 41s
